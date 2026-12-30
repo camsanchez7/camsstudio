@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Camila Sánchez · Product &amp; Multimedia Designer</title>
+  <meta name="description" content="Diseñadora multimedial freelance: identidad visual, diseño UX/UI y desarrollo web para marcas con personalidad.">
+  <meta name="author" content="Camila Sánchez">
+  <meta name="theme-color" content="#FEFFFA">
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Al compartir el link (WhatsApp, LinkedIn, redes) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Camila Sánchez">
+  <meta property="og:title" content="Camila Sánchez · Product &amp; Multimedia Designer">
+  <meta property="og:description" content="Diseñadora multimedial freelance: identidad visual, diseño UX/UI y desarrollo web para marcas con personalidad.">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Cuando tengas dominio, sumá la imagen de vista previa con la URL completa:
+  <meta property="og:url" content="https://tudominio.com/index.html">
+  <meta property="og:image" content="https://tudominio.com/assets/img/og-image.jpg"> -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Dancing+Script:wght@500&family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/config.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="nav__logo" href="index.html" aria-label="Camila Sánchez, ir al inicio"><img src="assets/img/logo-cs.png" alt="CS"></a>
+      <button class="nav__burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav__links">
+        <li><a href="portfolio.html">Portafolio</a></li>
+        <li><a href="index.html#sobre-mi">Sobre mí</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- PORTADA: los objetos se definen en js/config.js > desk.items y se pueden arrastrar -->
+    <section class="desk" data-desk>
+      <div class="desk__title">
+        <h1 class="desk__name">Camila Sánchez</h1>
+        <p class="desk__role">Product &amp; Multimedia Designer</p>
+        <div class="desk__btns">
+          <a class="btn btn--pill btn--fill" href="servicios.html" style="--c: var(--btn-1); --c-on: var(--btn-1-on)">Conocé mis servicios</a>
+          <a class="btn btn--pill" href="contacto.html" style="--c: var(--btn-2); --c-on: var(--btn-2-on)">Trabajemos juntxs!</a>
+        </div>
+      </div>
+      <p class="desk__hint" aria-hidden="true">Arrastrá los objetos y acomodalos como quieras</p>
+    </section>
+
+    <!-- PROYECTOS: carrusel automático (velocidad en js/config.js > carousel) -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title" data-reveal><img class="title-ic" src="assets/iconos/bola-de-cristal.png" alt="" aria-hidden="true">Proyectos</h2>
+        <p class="carousel__lead" data-reveal>Diseño y desarrollo de interfaces digitales y marcas con personalidad.</p>
+      </div>
+      <div class="carousel" data-carousel>
+        <div class="carousel__track">
+            <a class="slide" href="proyecto-clivy.html" aria-label="Clivy"><img class="ph" src="assets/proyectos/clivy/portada.webp" alt="Clivy" loading="lazy"></a>
+            <div class="slide is-soon" aria-label="Reliquia, próximamente"><img class="ph" src="assets/proyectos/reliquia/portada.webp" alt="Reliquia" loading="lazy"></div>
+            <a class="slide" href="proyecto-umumaki.html" aria-label="Umumaki"><img class="ph" src="assets/proyectos/umumaki/portada.webp" alt="Umumaki" loading="lazy"></a>
+            <a class="slide" href="proyecto-arsis.html" aria-label="Arsis"><img class="ph" src="assets/proyectos/arsis/portada.webp" alt="Arsis" loading="lazy"></a>
+            <a class="slide" href="proyecto-undomiel.html" aria-label="Undomiel"><img class="ph" src="assets/proyectos/undomiel/portada.webp" alt="Undomiel" loading="lazy" style="object-fit: contain; background: #fdf1dd"></a>
+        </div>
+      </div>
+      <div class="container"><a class="btn btn--arrow" href="portfolio.html">Mirá todos los proyectos <img class="arrow-ic" src="assets/img/flecha.png" alt="" aria-hidden="true"></a></div>
+    </section>
+
+    <!-- SERVICIOS: cards en abanico -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <h2 class="section-title" data-reveal><img class="title-ic" src="assets/iconos/sombrero.png" alt="" aria-hidden="true">Servicios</h2>
+        <div class="svc-cards" data-reveal-group>
+          <article class="svc-card" data-reveal>
+            <h3 class="svc-card__title">Identidad Visual &amp; Branding Digital</h3>
+            <p class="svc-card__desc">Construcción visual de marcas pensadas para destacar en el entorno digital.</p>
+            <a class="btn svc-card__btn" href="servicios.html#branding">Lo quiero</a>
+          </article>
+          <article class="svc-card" data-reveal>
+            <h3 class="svc-card__title">Diseño UI/UX &amp; Prototipado</h3>
+            <p class="svc-card__desc">Interfaces intuitivas, atractivas y centradas en la experiencia del usuario.</p>
+            <a class="btn svc-card__btn" href="servicios.html#ux-ui">Lo quiero</a>
+          </article>
+          <article class="svc-card" data-reveal>
+            <h3 class="svc-card__title">Diseño &amp; Desarrollo Web Responsive</h3>
+            <p class="svc-card__desc">Páginas de impacto diseñadas para comunicar valor y convertir visitas en clientes.</p>
+            <a class="btn svc-card__btn" href="servicios.html#web">Lo quiero</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sobre-mi">
+      <div class="container">
+        <h2 class="section-title" data-reveal><img class="title-ic" src="assets/iconos/estrellas-azules.png" alt="" aria-hidden="true">¿Quién es Cam?</h2>
+        <div class="about">
+          <div class="about__media" data-reveal>
+            <div class="about__badge">
+              <img class="about__photo" src="assets/img/cam-badge.webp" alt="Foto de Camila Sánchez en una credencial colgante" loading="lazy">
+              <img class="about__sticker about__sticker--tl" src="assets/img/etiquetas/branding.webp" alt="" aria-hidden="true" loading="lazy">
+              <img class="about__sticker about__sticker--br" src="assets/img/etiquetas/https.webp" alt="" aria-hidden="true" loading="lazy">
+            </div>
+          </div>
+          <div data-reveal>
+            <p class="about__word">versatilidad y expresión...</p>
+            <p class="about__text">Branding, UX/UI y web, todo en un mismo lugar. Soy Cam y diseño para marcas que quieren destacarse sin perder su esencia. Cada proyecto arranca con una buena charla, y a partir de ahí lo hacemos realidad.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta-center"><a class="btn btn--solid btn--arrow" href="contacto.html">Quiero contactarme <img class="arrow-ic" src="assets/img/flecha.png" alt="" aria-hidden="true"></a></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <p class="footer__kicker">¿Tenés un proyecto en mente?</p>
+          <a class="footer__cta" href="contacto.html">Trabajemos juntxs <img class="arrow-ic" src="assets/img/flecha.png" alt="" aria-hidden="true"></a>
+        </div>
+        <a class="footer__mail" href="mailto:camila.ersanchez@gmail.com">camila.ersanchez@gmail.com</a>
+      </div>
+      <div class="footer__bottom">
+        <a class="footer__brand" href="index.html" aria-label="Camila Sánchez, ir al inicio"><img src="assets/img/logo-cs.png" alt="CS"></a>
+        <ul class="footer__social">
+          <li><a href="https://www.instagram.com/cams.multimedia/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.linkedin.com/in/camsanchez-r/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <!-- TikTok: pegá tu link en el href -->
+          <li><a href="#" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="mailto:camila.ersanchez@gmail.com">Mail</a></li>
+        </ul>
+        <p class="footer__copy">© <span data-year></span> Camila Sánchez</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

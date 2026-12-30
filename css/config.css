@@ -1,0 +1,145 @@
+/* ==========================================================================
+   CONFIG.CSS · Panel de control visual
+   Por ahora en blanco y negro. Cuando sumes color, cambialo acá.
+   ========================================================================== */
+
+:root {
+  /* ---------- Color (tema claro) ----------
+     El tema se elige en js/config.js → theme: "claro" u "oscuro".
+     Los colores del tema oscuro están más abajo, en :root[data-theme="oscuro"]. */
+  --c-bg:        #FEFFFA;   /* fondo blanco roto */
+  --c-ink:       #0B0B0B;   /* texto principal (negro suave) */
+  --c-soft:      #6e6e6e;   /* texto secundario (gris) */
+  --c-line:      #dedede;   /* líneas y bordes suaves */
+  --c-ph:        #f0f0f0;   /* fondo de imágenes de reemplazo */
+  --c-paper:     #f7f5ef;   /* marco de las polaroids */
+
+  /* ---------- Tipografía ----------
+     --f-display: tu nombre y títulos grandes (Instrument Serif)
+     --f-pixel:   cursiva de puntos, se aplica con data-pixel en cualquier texto
+     --f-sans:    roles, textos, navegación, botones                       */
+  --f-display: "Instrument Serif", Georgia, serif;   /* nombre, títulos y logo */
+  --f-display-track: .025em; /* separación entre letras de Instrument Serif (2.5%) */
+  --page-title-max: 26ch;   /* ancho máximo de los títulos de página (Servicios, Portfolio, Contacto) */
+  --logo-h: 34px;          /* alto del logo CS en la barra */
+  --logo-footer-h: 45px;   /* alto del logo CS en el footer */
+  /* Bajada del nombre en la portada */
+  --role-size: clamp(.85rem, 1.4vw, 1.05rem);
+  --role-track: .18em;
+  --role-color: var(--c-ink);
+  /* Etiqueta "Próximamente" */
+  --soon-bg: #ECECE6;   /* gris claro */
+  --soon-color: #3a3a3a;
+  --f-pixel:   "Dancing Script", cursive;    /* cursiva con puntos (data-pixel), para usar donde quieras */
+  --f-sans:    "Geist", "Inter", system-ui, sans-serif;
+
+  --fs-name:   clamp(3.4rem, 10vw, 8.5rem);
+  --fs-h1:     clamp(2.4rem, 6vw, 4.5rem);
+  --fs-h2:     clamp(2rem, 4.5vw, 3.4rem);
+  --fs-h3:     clamp(1.5rem, 2.6vw, 2rem);
+  --fs-role:   clamp(.95rem, 1.6vw, 1.15rem);
+  --fs-body:   1rem;
+  --fs-small:  .85rem;
+
+  /* ---------- Objetos de la portada ---------- */
+  --obj-shadow:      drop-shadow(0 12px 14px rgba(0, 0, 0, .18));
+  --obj-shadow-drag: drop-shadow(0 24px 26px rgba(0, 0, 0, .28));
+
+  /* ---------- Cards de servicios ---------- */
+  --c-surface:   #FEFFFA;   /* fondo de las cards */
+  /* Paleta: Blush #F98093 · Pistachio #699407 · Grass #384704 (+ blanco #FEFFFA y negro #0B0B0B) */
+  --white:       #FEFFFA;   /* blanco fijo (texto sobre colores, en ambos temas) */
+  --blush:       #f98093;
+  --pistachio:   #699407;
+  --grass:       #384704;
+  --svc-1:       var(--blush);       /* borde card 1 */
+  --svc-2:       var(--pistachio);   /* borde card 2 */
+  --svc-3:       var(--grass);       /* borde card 3 */
+  --svc-1-on:    #0B0B0B;            /* texto sobre el color 1 (hover del botón) */
+  --svc-2-on:    var(--white);       /* texto sobre el color 2 */
+  --svc-3-on:    var(--white);       /* texto sobre el color 3 */
+  --card-hover-lift: -4px;          /* cuánto sube la card al pasar el mouse */
+  --card-hover-t:    .9s;           /* duración de la animación del hover */
+  --card-radius: 22px;
+
+  /* ---------- Botones de la portada ---------- */
+  --btn-1:       var(--svc-1);   /* "Conocé mis servicios" (relleno) */
+  --btn-1-on:    var(--svc-1-on);
+  --btn-2:       var(--svc-2);   /* "Trabajemos juntxs!" (borde) */
+  --btn-2-on:    var(--svc-2-on);
+
+  /* ---------- Íconos pixel de los títulos (assets/iconos/) ---------- */
+  --title-ic-h:   .8em;     /* alto del ícono, relativo al tamaño del título */
+  --title-ic-gap: .3em;     /* espacio entre el ícono y el texto */
+  --title-ic-top-h: .55em;  /* alto del ícono arriba de los títulos centrados (llave) */
+
+  /* ---------- Ícono de flecha (assets/img/flecha.png) ---------- */
+  --arrow-h:     1.8em;     /* alto de la flecha en botones y "Ver proyecto" */
+  --arrow-cta-h: .6em;      /* alto de la flecha grande del footer */
+
+  /* ---------- Carrusel ---------- */
+  --slide-w:      clamp(240px, 30vw, 420px);
+  --slide-gap:    clamp(1rem, 2vw, 1.5rem);
+  --slide-radius: 20px;
+  --work-radius:  20px;     /* redondeo de las imágenes del portfolio */
+  --case-cover-ratio: 16 / 9; /* proporción de las imágenes grandes del caso de estudio */
+  --case-bullet:  var(--blush); /* color de las viñetas en los casos de estudio */
+  /* Títulos de bloque en los casos (El pedido, La solución) */
+  --case-title-size: .85rem;
+  --case-title-track: .14em;
+  --case-title-color: #3a3a3a;   /* gris oscuro */
+  --case-title-gap: 1rem;    /* espacio entre título y texto */
+  --case-text-max: 62ch;
+  --case-row-left: 1fr;      /* ancho de la frase (izq) frente a la bajada (der) */
+  --svc-media-ratio: 4 / 3; /* proporción de las imágenes de la página Servicios */
+  --svc-ic-size: 1.5em;   /* tamaño de los íconos de "¿Qué incluye?" */
+  --svc-ic-gap: .6em;
+  --about-ratio:  900 / 2004; /* proporción de la foto de ¿Quién es Cam? (900 / 2004 = la credencial) */
+  --about-photo-pos: center bottom; /* cómo se ubica la foto dentro de ese espacio */
+  --about-radius: 0;       /* redondeo de las esquinas de la foto (0 porque la credencial ya tiene su forma) */
+  --about-h: clamp(340px, 34vw, 500px); /* alto de la credencial (el ancho se calcula solo) */
+  --about-card-top: .275;  /* dónde empieza la tarjeta dentro de la imagen (0 = arriba): el texto se centra con la tarjeta, no con el clip */
+  --swing-angle: 5deg;     /* cuánto se balancea la credencial al pasar el mouse */
+  --swing-dur:   1.8s;     /* duración del balanceo */
+  /* Etiquetas pegadas en la credencial (se mueven con ella) */
+  --sticker-w: 48%;          /* tamaño de las etiquetas, en relación al ancho de la credencial */
+  --sticker-tl-top: 30%;     /* etiqueta "Branding": arriba a la izquierda */
+  --sticker-tl-left: -22%;
+  --sticker-tl-rot: -12deg;
+  --sticker-br-bottom: 3%;   /* etiqueta "https://": abajo a la derecha */
+  --sticker-br-right: -22%;
+  --sticker-br-rot: 10deg;
+  --works-gap-row: calc(clamp(2.5rem, 5vw, 4rem) + 12px);   /* espacio entre filas del portfolio */
+  --works-gap-col: calc(clamp(1.5rem, 3vw, 2.5rem) + 12px); /* espacio entre columnas del portfolio */
+
+  /* ---------- Forma y espacio ---------- */
+  --btn-radius:  999px;     /* redondeo de todos los botones */
+  --radius:      0px;       /* subilo si querés bordes redondeados */
+  --container:   1160px;
+  --gutter:      clamp(1.25rem, 5vw, 3rem);
+  --section-gap: clamp(5rem, 12vw, 9rem);
+  --footer-gap:     calc(var(--section-gap) * 1.5);  /* espacio entre el contenido y el footer */
+  --footer-pad-top: clamp(4.5rem, 10vw, 7.5rem);    /* aire entre la línea del footer y "Trabajemos juntxs" */
+  --nav-h:       64px;
+  --nav-float-top: 14px;    /* separación de la barra flotante con el borde */
+  --nav-float-w:   880px;   /* ancho máximo de la barra flotante */
+  --nav-radius:    999px;   /* redondeo de la barra flotante */
+
+  /* ---------- Movimiento ---------- */
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --t:    .35s;
+}
+
+/* ---------- Tema oscuro (theme: "oscuro" en js/config.js) ---------- */
+:root[data-theme="oscuro"] {
+  --c-bg:        #0d0d0d;
+  --c-ink:       #f4f1ea;
+  --c-soft:      #9b978f;
+  --c-line:      #3a3a3a;
+  --c-ph:        #1c1c1c;
+  --c-surface:   #151515;
+  --svc-3:       var(--white);   /* grass no se lee sobre negro */
+  --svc-3-on:    #0B0B0B;
+  --obj-shadow:      drop-shadow(0 14px 18px rgba(0, 0, 0, .55));
+  --obj-shadow-drag: drop-shadow(0 26px 30px rgba(0, 0, 0, .7));
+}
